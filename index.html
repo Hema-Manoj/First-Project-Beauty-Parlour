@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Blossom Beauty — Home</title>
+
+    <!-- Bootstrap CSS (matching version for CSS & JS) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Optional: Bootstrap icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Your custom CSS (loaded after Bootstrap so it can override) -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <!-- NAVBAR (Bootstrap markup for responsive behaviour) -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                <div class="logo rounded-circle bg-primary text-white d-flex align-items-center justify-content-center"
+                    style="width:38px;height:38px">B</div>
+                <div class="d-none d-sm-block">
+                    <div class="brand-title mb-0">Blossom Beauty</div>
+                    <div class="brand-sub small text-muted">Beauty Parlour & Salon</div>
+                </div>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+                aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-2"><a class="btn btn-primary" href="contact.html">Book Now</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- HERO -->
+        <section class="hero py-5 bg-light">
+            <div class="container d-lg-flex align-items-center gap-4">
+                <div class="hero-left flex-fill">
+                    <h1 class="display-6">Glow up with Blossom — Your local beauty experts</h1>
+                    <p class="text-muted">Relax, refresh, and reveal your best self. We offer facials, hair styling,
+                        manicure &
+                        pedicure, bridal packages and bespoke treatments — crafted by experienced beauticians using
+                        premium
+                        products.</p>
+                    <p>
+                        <a class="btn btn-success me-2" href="contact.html">Book Appointment</a>
+                        <a class="btn btn-outline-primary" href="services.html">View Services</a>
+                    </p>
+                </div>
+
+                <aside class="card p-3 shadow-sm" style="min-width:220px;">
+                    <div>
+                        <div class="text-muted fw-bold">Book Appointment</div>
+                        <div class="text-muted small">Call / WhatsApp: +91 98765 43210</div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Services preview -->
+        <section class="services-preview py-5">
+            <div class="container">
+                <div class="section-head mb-4 text-center">
+                    <h2>Our Services</h2>
+                    <div class="text-muted">Expert stylists · Premium products</div>
+                </div>
+
+                <div class="row g-4">
+                    <article class="card col-md-4">
+                        <div class="card-body d-flex gap-3 align-items-start">
+                            <div class="fs-2">💆‍♀️</div>
+                            <div>
+                                <h5 class="card-title">Facials</h5>
+                                <p class="text-muted mb-0">Deep cleansing, hydrating and brightening facials tailored
+                                    for your skin
+                                    type.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card col-md-4">
+                        <div class="card-body d-flex gap-3 align-items-start">
+                            <div class="fs-2">💇‍♀️</div>
+                            <div>
+                                <h5 class="card-title">Hair Styling</h5>
+                                <p class="text-muted mb-0">Cuts, blow-dries, color touch-ups and occasion styling —
+                                    modern & classic
+                                    looks.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card col-md-4">
+                        <div class="card-body d-flex gap-3 align-items-start">
+                            <div class="fs-2">💅</div>
+                            <div>
+                                <h5 class="card-title">Manicure & Pedicure</h5>
+                                <p class="text-muted mb-0">Nail grooming, shaping, polish, spa treatments and gel
+                                    finishes.</p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="text-center mt-4">
+                    <a class="btn btn-outline-secondary" href="services.html">View All Services</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Carousel (Bootstrap) -->
+        <!-- Customer Feedback Carousel -->
+        <section class="testimonials py-5">
+            <div class="container text-center mb-4">
+                <h2 class="fw-bold">What Our Clients Say</h2>
+                <p class="text-muted">Real feedback from happy customers</p>
+            </div>
+
+            <div id="carouselExampleFade" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                <div class="carousel-inner">
+
+                    <!-- Slide 1 -->
+                    <div class="carousel-item active">
+                        <div class="d-flex flex-column flex-md-row align-items-center justify-content-center px-3">
+                            <img src="assets/images/slide1.png" class="img-fluid rounded shadow testimonial-img me-md-4"
+                                alt="Priya Sharma">
+                            <div class="text-center text-md-start">
+                                <h4 class="fw-bold mt-3 mt-md-0">Priya Sharma</h4>
+                                <p class="text-muted mb-1">Bridal Makeup Client</p>
+                                <p class="fst-italic">“I booked Blossom Beauty for my wedding makeup and hair styling —
+                                    and it was the best decision! The team was so patient and made me feel absolutely
+                                    stunning. Everyone complimented my look, and the makeup stayed flawless till the end
+                                    of the day. Highly recommend their bridal package!”</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="carousel-item">
+                        <div class="d-flex flex-column flex-md-row align-items-center justify-content-center px-3">
+                            <img src="assets/images/slide2.png" class="img-fluid rounded shadow testimonial-img me-md-4"
+                                alt="Sneha Patel">
+                            <div class="text-center text-md-start">
+                                <h4 class="fw-bold mt-3 mt-md-0">Sneha Patel</h4>
+                                <p class="text-muted mb-1">Regular Client (Hair & Spa)</p>
+                                <p class="fst-italic">“I’ve been visiting Blossom Beauty every month for the past year,
+                                    and it’s my go-to place for hair and skincare. The staff is friendly, the
+                                    environment relaxing, and they always know exactly what my hair needs. Definitely a
+                                    5-star experience every time!”</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="carousel-item">
+                        <div class="d-flex flex-column flex-md-row align-items-center justify-content-center px-3">
+                            <img src="assets/images/slide3.png" class="img-fluid rounded shadow testimonial-img me-md-4"
+                                alt="Meena Krishnan">
+                            <div class="text-center text-md-start">
+                                <h4 class="fw-bold mt-3 mt-md-0">Meena Krishnan</h4>
+                                <p class="text-muted mb-1">First-Time Visitor</p>
+                                <p class="fst-italic">“I was nervous to try a new salon, but Blossom Beauty completely
+                                    won me over! From the warm welcome to the professional service, everything was
+                                    perfect. The facial and manicure were amazing — I left feeling so fresh and
+                                    confident.”</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Carousel Controls -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="py-4 bg-dark text-light mt-5">
+        <div class="container d-flex justify-content-between">
+            <div>© <span id="year"></span> Blossom Beauty Parlour</div>
+            <div class="text-muted">Address: 12 Rose Street, Your City · +91 98765 43210</div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS (bundle includes Popper). Must come BEFORE your main.js -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Your script (after Bootstrap) -->
+    <script src="assets/js/main.js"></script>
+
+    <script>
+        // small fallback to set year if your main.js doesn't
+        try { document.getElementById('year').textContent = new Date().getFullYear(); } catch (e) { }
+    </script>
+</body>
+
+</html>

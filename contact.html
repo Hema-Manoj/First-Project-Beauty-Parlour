@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Blossom Beauty — Contact</title>
+    <!-- make sure this path matches your project structure -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header class="nav">
+        <div class="brand">
+            <div class="logo">B</div>
+            <div>
+                <div class="brand-title">Blossom Beauty</div>
+                <div class="brand-sub muted">Beauty Parlour & Salon</div>
+            </div>
+        </div>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="pricing.html">Pricing</a>
+            <a href="contact.html">Contact</a>
+            <a class="cta" href="contact.html">Book Now</a>
+        </nav>
+
+        <button class="menu-btn" id="menuBtn" aria-label="menu">☰</button>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+        <section class="contact" id="contact">
+            <div class="section-head">
+                <h2>Contact & Bookings</h2>
+                <div class="muted">Send us a message — we'll reply within 24 hours</div>
+            </div>
+
+            <div class="card">
+                <form id="contactForm" novalidate>
+                    <label for="name">Name</label>
+                    <input id="name" name="name" type="text" placeholder="Your full name" required />
+
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" placeholder="you@example.com" required />
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" placeholder="Tell us about the service you'd like..."
+                        required></textarea>
+
+                    <div class="form-row">
+                        <button class="btn" type="submit">Send Message</button>
+                        <div id="formMsg" class="muted form-msg" aria-live="polite"></div>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-inner">
+            <div>© <span id="year"></span> Blossom Beauty Parlour</div>
+            <div class="muted">Address: 12 Rose Street, Your City · +91 98765 43210</div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
